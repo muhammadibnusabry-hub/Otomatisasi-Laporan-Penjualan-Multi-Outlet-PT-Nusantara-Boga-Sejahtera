@@ -1,0 +1,9 @@
+proses_pembersihan,jumlah_sebelum,jumlah_sesudah,jumlah_terpengaruh,alasan
+Membersihkan ID transaksi,5197,5196,1,"Menghapus ID kosong, hanya berisi spasi, atau baris judul kolom."
+Menyeragamkan format tanggal,5196,5196,0,Tanggal dibaca berdasarkan format masing-masing outlet. Tanggal yang tidak valid dihapus.
+Memperbaiki kode produk,5196,5196,12,Kode produk diperbaiki berdasarkan kecocokan nama produk dengan master.
+Menghapus kode produk tidak valid,5196,5188,8,Kode produk tidak ditemukan dalam master dan tidak dapat diperbaiki.
+Menyeragamkan nama produk,5188,5188,0,Nama produk disesuaikan dengan nama resmi pada master produk.
+Membersihkan qty tidak wajar,5188,5153,35,"Qty kosong, bukan angka, nol, dan negatif dihapus karena bukan jumlah penjualan positif."
+Membersihkan harga satuan,5153,5153,0,Harga teks dikonversi menjadi angka. Harga kosong atau tidak dapat dibaca dihapus.
+Menghapus transaksi duplikat,5153,5113,40,Transaksi dengan ID sama pada outlet yang sama disimpan satu kali.
